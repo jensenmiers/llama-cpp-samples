@@ -37,8 +37,9 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Models (large files - uncomment if you want to ignore them)
-# models/
+# Models (large files - too large for GitHub)
+models/
+*.gguf
 
 # Environment variables
 .env
